@@ -1,4 +1,7 @@
 # monitor
+
+**Monitor everything. Detect problems early. Stay informed.**
+
 Self-hosted service availability and reliability monitoring.
 
 Initial repository baseline; no application implementation is included yet.
